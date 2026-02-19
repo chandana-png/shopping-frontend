@@ -1,0 +1,63 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --header-bg: #131921;
+  --header-nav-bg: #232f3e;
+  --header-text: #fff;
+  --header-text-muted: #ccc;
+  --orange: #febd69;
+  --orange-dark: #f0c14b;
+  --orange-accent: #ff9900;
+  --link: #007185;
+  --link-hover: #c7511f;
+  --body-bg: #eaeded;
+  --card-bg: #fff;
+  --text: #0f1111;
+  --border: #ddd;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  font-size: 14px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--body-bg);
+  line-height: 1.4;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul, ol {
+  list-style: none;
+}
